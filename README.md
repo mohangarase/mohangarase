@@ -1,36 +1,42 @@
 # 👋 Hey, I'm Mohan Garase
 
-<h3 align="center">🚀 Flutter Developer | Mobile App Developer</h3>
+<h3 align="center">🚀 Flutter & Dart Developer</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Flutter+Developer+%F0%9F%92%99;Building+Beautiful+Mobile+Apps+%F0%9F%93%B1;Turning+Ideas+Into+Reality+%E2%9C%A8;Code+%E2%80%A2+Learn+%E2%80%A2+Grow" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Flutter+%26+Dart+Developer;Building+Cross+Platform+Apps;Creating+Beautiful+UI+Experiences;Turning+Ideas+Into+Reality" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/mohangarase">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Flutter-Developer-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-Language-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flutter-Primary-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Dart-Primary-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
 </p>
 
 ---
 
 ## 💫 About Me
 
-- 👨‍💻 Passionate Flutter Developer.
-- 📱 Building modern and responsive mobile applications.
-- 🔥 Exploring Firebase and REST API integration.
-- 🌱 Always learning and improving my skills.
-- 🎯 Focused on writing clean and maintainable code.
-- ⚡ Turning creative ideas into real-world applications.
+- 👨‍💻 Flutter & Dart Developer.
+- 📱 Focused on Cross-Platform Mobile App Development.
+- 💙 Strong focus on Flutter and Dart (90% of my development work).
+- 🎨 Building beautiful and responsive UI experiences.
+- 🔥 Working with Firebase and REST API integration.
+- 🚀 Passionate about creating real-world applications.
+- 🌱 Always learning and improving my development skills.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ My Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio,vscode,git,github,figma" />
+### 💙 Primary Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=flutter,dart" />
+</p>
+
+### ⚡ Tools & Other Technologies
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=firebase,androidstudio,vscode,git,github,figma" />
 </p>
 
 ---
@@ -52,7 +58,7 @@
 
 <p align="center">
   <a href="https://github.com/mohangarase?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore-My%20Repositories-8B5CF6?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/Explore-My%20Projects-8B5CF6?style=for-the-badge&logo=github" />
   </a>
 </p>
 
@@ -68,8 +74,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
-
----
 
 <h3 align="center">💜 Code • Learn • Build • Grow</h3>
 
