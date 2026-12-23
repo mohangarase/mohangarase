@@ -24,7 +24,7 @@ Explore my repositories to see my projects and development work.
 ### 🤝 Connect With Me
 
 - GitHub: https://github.com/mohangarase
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/mohan-garase-596090250/
 - Portfolio: [Your Website]
 
 **Code • Learn • Grow**
