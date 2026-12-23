@@ -81,7 +81,7 @@
   <a href="https://github.com/mohangarase" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/mohan-garase-596090250/" target="_blank">
+  <a href="https://www.linkedin.com/in/mohan-garase-596090250" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect%20With%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
