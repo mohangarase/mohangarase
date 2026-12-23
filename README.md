@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Mohan Garase 👋
 
-<!--
-**mohangarase/mohangarase** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Flutter Developer | Mobile App Developer
 
-Here are some ideas to get you started:
+I am a passionate Flutter Developer focused on building beautiful, responsive, and user-friendly mobile applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- 🔭 Working on Flutter Development
+- 🌱 Learning new technologies
+- 💻 Interested in Mobile App Development
+- 🚀 Love building real-world projects
+
+### 🛠️ Tech Stack
+
+- Flutter
+- Dart
+- Firebase
+- Git & GitHub
+- REST API
+
+### 📌 Featured Projects
+
+Explore my repositories to see my projects and development work.
+
+### 🤝 Connect With Me
+
+- GitHub: https://github.com/mohangarase
+- LinkedIn: [Your LinkedIn URL]
+- Portfolio: [Your Website]
+
+**Code • Learn • Grow**
+n fact: ...
 -->
